@@ -27,7 +27,7 @@ python -m piptools sync
 
 ## dependabot.yml
 
-Add security updates automatically for Python packages with [dependabot](https://docs.github.com/en/code-security/dependabot/dependabot-security-updates/configuring-dependabot-security-updates#managing-dependabot-security-updates-for-your-repositories).
+Add security updates automatically for Python packages with [dependabot](https://docs.github.com/en/code-security/dependabot/dependabot-security-updates/configuring-dependabot-security-updates#managing-dependabot-security-updates-for-your-repositories) — see `dependabot.yml`.
 
 ## Ruff code quality tools
 
