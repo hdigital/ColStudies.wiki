@@ -12,8 +12,7 @@ meta data, project options, and packaging information for Python projects.
 
 ## requirements.in
 
-Pin dependencies with [pip-tools](https://github.com/jazzband/pip-tools#requirements-from-requirementsin) defined in `requirements.in` in a `requirements.txt`file. 
-
+Pin dependencies with [pip-tools](https://github.com/jazzband/pip-tools#requirements-from-requirementsin) defined in `requirements.in` in a `requirements.txt`file.
 
 ```sh
 # install pip-tools
@@ -22,3 +21,7 @@ python -m pip install pip-tools
 # install and upgrade dependencies
 python -m piptools compile --generate-hashes --upgrade requirements.in
 ```
+
+## dependabot.yml
+
+Add security updates automatically for Python packages with [dependabot](https://docs.github.com/en/code-security/dependabot/dependabot-security-updates/configuring-dependabot-security-updates#managing-dependabot-security-updates-for-your-repositories).
