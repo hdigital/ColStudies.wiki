@@ -20,6 +20,9 @@ python -m pip install pip-tools
 
 # install and upgrade dependencies
 python -m piptools compile --generate-hashes --upgrade requirements.in
+
+# sync installed packages with requirements.txt
+python -m piptools sync
 ```
 
 ## dependabot.yml
