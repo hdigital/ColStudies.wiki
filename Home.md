@@ -25,3 +25,13 @@ python -m piptools compile --generate-hashes --upgrade requirements.in
 ## dependabot.yml
 
 Add security updates automatically for Python packages with [dependabot](https://docs.github.com/en/code-security/dependabot/dependabot-security-updates/configuring-dependabot-security-updates#managing-dependabot-security-updates-for-your-repositories).
+
+## Ruff code quality tools
+
+Use [Ruff](https://github.com/astral-sh/ruff) to [format](https://docs.astral.sh/ruff/formatter/) and [lint](https://docs.astral.sh/ruff/linter/) Python code.
+
+```
+python -m ruff format .
+
+ruff check . --fix
+```
