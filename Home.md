@@ -1,10 +1,10 @@
-# ColStudies code revision notes
+# ColStudies code revision
 
+A brief summary and notes about ColStudies code revisions in this repository.
 
 ## pyproject.toml
 
-A `pyproject.toml` in the root folder of a Python project folder includes core
-meta data, project options, and packaging information for Python projects.
+Add a `pyproject.toml` to include core meta data and project options.
 
 - see [PEP 621 example](https://packaging.python.org/en/latest/specifications/declaring-project-metadata/#example)
   for meta data fields
