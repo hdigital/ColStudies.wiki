@@ -9,3 +9,16 @@ meta data, project options, and packaging information for Python projects.
 - see [PEP 621 example](https://packaging.python.org/en/latest/specifications/declaring-project-metadata/#example)
   for meta data fields
 - _name_ and _version_ are required
+
+## requirements.in
+
+Pin dependencies with [pip-tools](https://github.com/jazzband/pip-tools#requirements-from-requirementsin) defined in `requirements.in` in a `requirements.txt`file. 
+
+
+```sh
+# install pip-tools
+python -m pip install pip-tools
+
+# install and upgrade dependencies
+python -m piptools compile --generate-hashes --upgrade requirements.in
+```
