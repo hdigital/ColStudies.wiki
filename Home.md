@@ -38,3 +38,7 @@ python -m ruff format .
 
 ruff check . --fix
 ```
+
+## Zenodo metadata
+
+Add [Zenodo metadata](https://developers.zenodo.org/#github) in `.zenodo.json`
