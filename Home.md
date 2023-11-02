@@ -42,3 +42,12 @@ ruff check . --fix
 ## Zenodo metadata
 
 Add [Zenodo metadata](https://developers.zenodo.org/#github) in `.zenodo.json`
+
+## Readme update
+
+Use VS-Code Markdown linter to correct Markdown issues.
+
+Some minor restructuring of readme.
+
+Add Python usage of project to readme.
+
