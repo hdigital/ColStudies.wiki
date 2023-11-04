@@ -12,14 +12,14 @@ Add a `pyproject.toml` to include core meta data and project options.
 
 ## requirements.in
 
-Pin dependencies with [pip-tools](https://github.com/jazzband/pip-tools#requirements-from-requirementsin) defined in `requirements.in` in a `requirements.txt`file.
+Pin dependencies with [pip-tools](https://github.com/jazzband/pip-tools) defined in `pyproject.toml` in a `requirements.txt`file.
 
 ```sh
 # install pip-tools
 python -m pip install pip-tools
 
 # install and upgrade dependencies
-python -m piptools compile --generate-hashes --upgrade requirements.in
+python -m piptools compile --upgrade --extra dev --generate-hashes pyproject.toml
 
 # sync installed packages with requirements.txt
 python -m piptools sync
